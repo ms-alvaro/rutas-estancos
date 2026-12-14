@@ -1,33 +1,45 @@
-RUTAS DE ESTANCOS – Instrucciones
+RUTAS DE ESTANCOS – Instrucciones (versión 1.6)
 
 QUÉ ES
-Una app para el móvil con los 649 estancos repartidos en 20 zonas (4 semanas, de lunes a viernes).
+Una app para el móvil con 654 estancos repartidos en 20 zonas (4 semanas, de lunes a viernes).
 Cada zona es un día de trabajo con estancos cercanos entre sí, en el orden de ruta sugerido.
 
 CÓMO SE USA
 - Zonas: toca una zona y verás sus estancos en orden (1, 2, 3...).
   Por cada estanco pulsa: ✅ Compró / ❌ No compró / 🤔 Duda / 🔒 Cerrado.
-  Si te equivocas, toca otra vez el mismo botón y vuelve a "pendiente".
-  📝 Nota: para apuntar lo que quieras. 🧭 Ir: abre Google Maps para llegar.
+  Para deshacer, toca otra vez el mismo botón y vuelve a "pendiente".
+  📝 Nota: para apuntar lo que quieras (se guarda sola mientras escribes).
+  👤 Contacto: nombre, teléfono y otros datos. El teléfono se puede pulsar para llamar.
+  🧭 Ir: abre Google Maps para llegar.
   El desplegable "Zona X" sirve para pasar un estanco a otro día.
+- Buscador: por número de estanco (280332 o solo 332), calle, nombre de contacto o teléfono.
+  El botón 123 / ABC cambia entre teclado numérico y normal.
 - Anotar visitas de días anteriores: en Zonas, cambia "Fecha de las visitas que anotes"
-  al día en que fuiste, busca cada estanco por su número (ej. 280332) y marca su estado.
-  Arriba aparece un aviso amarillo; pulsa "Volver a hoy" al terminar.
-  Cada estanco visitado muestra su fecha de visita (📅) y se puede corregir ahí mismo.
+  al día en que fuiste, busca cada estanco y marca su estado. Arriba aparece un aviso
+  amarillo; pulsa "Volver a hoy" al terminar. Cada estanco visitado muestra su fecha (📅)
+  y se puede corregir ahí mismo.
 - Mapa: todos los estancos con colores según su estado. Elige una zona arriba para ver la ruta.
 - Cerca de mí: usa el GPS para mostrar los estancos pendientes más cercanos.
-- Datos: estadísticas, exportar a Excel, copia de seguridad y fecha de inicio del plan.
+- Datos: estadísticas, exportar a Excel, copias de seguridad y fecha de inicio del plan.
 
 SIN INTERNET
-Todo funciona sin conexión (anotar, listas, GPS, buscar). El fondo del mapa (las calles)
-necesita internet la primera vez; sin conexión se ven los barrios y los puntos.
+La app se abre y funciona sin conexión (anotar, listas, GPS, buscar). El fondo del mapa
+(las calles) necesita internet la primera vez; sin conexión se ven los barrios y los puntos.
 Consejo: abre por la mañana con wifi el mapa de la zona del día y quedará guardado.
+Cuando haya una versión nueva aparecerá el aviso "Hay una versión nueva": tócalo.
 
 GUARDAR LOS DATOS
 Todo se guarda solo en el móvil. Aun así, cada viernes pulsa en Datos →
 "Descargar copia de seguridad" y envíatela por WhatsApp o email.
-Si cambias de móvil: Datos → "Restaurar copia de seguridad".
+Un punto rojo en la pestaña Datos avisa cuando llevas más de una semana sin copia.
+
+IMPORTAR DATOS (otro móvil, o visitas antiguas)
+Datos → "Importar / restaurar copia" → elige el archivo .json →
+  · Combinar: añade lo del archivo sin borrar nada de este móvil (lo normal).
+  · Sustituir todo: deja el móvil exactamente como el archivo.
+Si te equivocas: Datos → "Deshacer última restauración o borrado".
 IMPORTANTE: no borres los datos de navegación del navegador, o se perderán las anotaciones.
+En iPhone usa siempre el icono de la pantalla de inicio (Safari guarda los datos aparte).
 
 INSTALAR EN EL MÓVIL
 Abre el enlace de la app en el navegador (Safari en iPhone, Chrome en Android) y elige
