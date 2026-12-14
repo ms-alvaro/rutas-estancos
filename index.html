@@ -747,6 +747,9 @@ td:first-child,th:first-child{text-align:left}
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(76px + env(safe-area-inset-bottom));background:#1d2430;color:#fff;padding:9px 14px;border-radius:20px;font-size:14px;z-index:2000;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.show{opacity:.95}
 .hidden{display:none!important}
+.qrow{display:flex;gap:8px;margin-bottom:10px}
+.qrow .search{margin:0;flex:1;min-width:0}
+.qkb{flex:none;border:1px solid var(--line);background:#eef2f7;color:var(--brand);border-radius:10px;padding:0 12px;font-size:15px;font-weight:700;font-family:inherit}
 .fanot{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin:-2px 2px 10px}
 .fanot input{font-size:15px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;width:auto}
 .vdate{display:inline-flex;align-items:center;gap:3px}
@@ -886,24 +889,35 @@ function mountCards(html,extras){
 
 /* ---------- vista: zonas ---------- */
 let q='';
+let numPad=localStorage.getItem('estancos_numpad')==='1';
 function vZonas(){
   if(curZone)return vZona(curZone);
   H('Rutas de estancos');
-  const tz=todayZone();
-  let h=`<input class="search" id="q" type="search" inputmode="search" placeholder="🔎 Nº de estanco (ej. 280332) o calle…" value="${esc(q)}">
-  <div class="fanot"><span>📅 Fecha de las visitas que anotes:</span><input type="date" id="fanot" value="${fechaVisita()}" max="${iso(new Date())}"></div>`;
+  const h=`<div class="qrow"><input class="search" id="q" type="search" ${numPad?'inputmode="numeric" pattern="[0-9]*"':'inputmode="search"'} autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="${numPad?'🔎 Nº de estanco (ej. 280332)':'🔎 Nº de estanco (ej. 280332) o calle…'}" value="${esc(q)}"><button id="qkb" class="qkb" title="Cambiar teclado">${numPad?'ABC':'123'}</button></div>
+  <div class="fanot"><span>📅 Fecha de las visitas que anotes:</span><input type="date" id="fanot" value="${fechaVisita()}" max="${iso(new Date())}"></div>
+  <div id="zbody"></div>`;
+  $('#main').innerHTML=h;
+  zBody();bindQ();
+}
+/* solo se redibuja la parte de abajo: el buscador no se toca y el teclado no cambia */
+function zBody(){
+  const box=$('#zbody'); if(!box)return;
+  let h='';
   if(q.trim().length>=2){
     const res=searchStores(q);
-    h+=res.length?res.map(s=>storeCard(s,{showZone:true})).join(''):'<div class="empty">Sin resultados</div>';
-    mountCards(h);bindQ();return;
+    h=res.length?res.map(s=>storeCard(s,{showZone:true})).join(''):'<div class="empty">Sin resultados</div>';
+    box.innerHTML=h;
+    res.forEach(s=>{const el=document.getElementById('c'+s.id);if(el)el._extra={showZone:true}});
+    return;
   }
+  const tz=todayZone();
   if(tz){const z=ZN[tz];h+=`<div class="lbl">Hoy toca</div>`+zoneRow(z,true)}
   h+=`<div class="lbl">Plan del mes · 4 semanas, lunes a viernes</div><div class="hint">Cada zona es un día de trabajo con estancos cercanos entre sí. Puedes hacerlas en el orden que quieras. Fecha de inicio: <b>${fmtD(dayDate(1))}</b> (cámbiala en 💾 Datos).</div>`;
   for(let w=0;w<4;w++){
     h+=`<div class="lbl">Semana ${w+1}</div>`;
     DATA.zones.slice(w*5,w*5+5).forEach(z=>h+=zoneRow(z,z.z===tz));
   }
-  mountCards(h);bindQ();
+  box.innerHTML=h;
 }
 function searchStores(q){
   const t=norm(q).trim(),dig=t.replace(/\s/g,'');
@@ -916,7 +930,11 @@ function searchStores(q){
 function norm(s){return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
 function bindQ(){
   const f=$('#fanot');if(f)f.onchange=()=>{const v=f.value;fechaAnot=(!v||v===iso(new Date()))?null:v;toast(fechaAnot?'Lo que anotes ahora quedará con fecha '+fmtD(new Date(v+'T12:00:00')):'Anotando con fecha de hoy');header(curTitle,curBack)};
-  const i=$('#q');i.oninput=()=>{q=i.value;const pos=i.selectionStart;vZonas();const j=$('#q');j.focus();j.setSelectionRange(pos,pos)}}
+  const i=$('#q');i.oninput=()=>{q=i.value;zBody()};
+  $('#qkb').onclick=()=>{numPad=!numPad;localStorage.setItem('estancos_numpad',numPad?'1':'0');
+    i.setAttribute('inputmode',numPad?'numeric':'search');if(numPad)i.setAttribute('pattern','[0-9]*');else i.removeAttribute('pattern');
+    i.placeholder=numPad?'🔎 Nº de estanco (ej. 280332)':'🔎 Nº de estanco (ej. 280332) o calle…';
+    $('#qkb').textContent=numPad?'ABC':'123';i.blur();setTimeout(()=>i.focus(),60)}}
 function zoneRow(z,today){
   const list=storesIn(z.z),c=counts(list),n=list.length,done=n-c.pendiente;
   return `<div class="card ${today?'today':''}" onclick="openZone(${z.z})"><div class="zrow">
