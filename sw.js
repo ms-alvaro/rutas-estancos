@@ -1,7 +1,7 @@
 /* Rutas de Estancos – funcionamiento sin conexión.
    La app se abre siempre desde la copia guardada en el móvil (al instante, con o sin cobertura)
    y, si hay internet, se actualiza en segundo plano para la próxima vez. */
-const C = 'estancos-app-v6';
+const C = 'estancos-app-v8';
 // El mapa descargado se guarda aparte ('estancos-mapa-v1') y lo gestiona la propia app: no se toca aquí.
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon.png'];
 
@@ -32,7 +32,12 @@ async function refresh(req, cache, cached) {
       changed = a !== b;
     }
     const key = new URL(req.url); key.search = '';   // misma entrada aunque la dirección lleve ?parámetros
-    await cache.put(key.href, res.clone());
+    if (isPage) {
+      // la página se guarda con sus dos nombres ('./' e 'index.html') para no abrir nunca una copia vieja
+      const scope = self.registration.scope;
+      await cache.put(new URL('./', scope).href, res.clone());
+      await cache.put(new URL('index.html', scope).href, res.clone());
+    } else await cache.put(key.href, res.clone());
     if (changed) {
       // La página puede estar todavía arrancando: se avisa varias veces (ella ignora los avisos repetidos).
       for (const wait of [0, 2000, 5000, 10000]) {

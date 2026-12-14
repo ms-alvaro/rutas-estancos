@@ -1,7 +1,11 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 2.2)
+RUTAS DE ESTANCOS – Instrucciones (versión 2.4)
 
 QUÉ ES
-Una app para el móvil con los estancos de Madrid repartidos en 20 zonas (4 semanas, de lunes a viernes).
+Una app para el móvil con los estancos de Madrid repartidos en 20 zonas: una zona por día de trabajo, de lunes a viernes.
+Los festivos y los días libres no cuentan: la zona pasa al siguiente día de trabajo.
+Para apuntar un día libre: Datos → "Días sin ruta" → elige la fecha → "Día libre".
+La ruta de cada día se ordena sola según el horario de cada estanco (los que cierran a las 14:00 van primero).
+Un estanco que encontraste cerrado sigue como pendiente: hay que volver en su horario.
 Cada zona es un día de trabajo con estancos cercanos entre sí, en el orden de ruta sugerido.
 Los estancos de Domingo no entran en tus rutas ni en tus cifras. Para verlos: Mapa → opción "Domingo".
 
@@ -36,7 +40,7 @@ CÓMO SE USA
 SIN INTERNET
 La app funciona entera sin conexión. Para tener también las calles del mapa sin conexión:
 Datos → "Descargar mapa de todas las zonas" (unos 30 MB, mejor con wifi, solo una vez).
-Cuando haya una versión nueva aparecerá el aviso "Hay una versión nueva": tócalo.
+Las versiones nuevas se instalan solas (al abrir la app o al volver a ella), sin perder nada.
 
 SINCRONIZACIÓN (Google Sheets y dos móviles)
 Si se configura (ver la carpeta Sincronizacion_Google_Sheets), los datos se envían solos a una hoja
