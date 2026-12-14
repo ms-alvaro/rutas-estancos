@@ -1,9 +1,9 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 2.1)
+RUTAS DE ESTANCOS – Instrucciones (versión 2.2)
 
 QUÉ ES
 Una app para el móvil con los estancos de Madrid repartidos en 20 zonas (4 semanas, de lunes a viernes).
 Cada zona es un día de trabajo con estancos cercanos entre sí, en el orden de ruta sugerido.
-Los estancos de Domingo aparecen en gris al final de cada zona: no entran en tu ruta ni en tus cifras.
+Los estancos de Domingo no entran en tus rutas ni en tus cifras. Para verlos: Mapa → opción "Domingo".
 
 CÓMO SE USA
 - Inicio (Zonas): arriba salen "Hoy toca volver" (visitas que tocan hoy o atrasadas), "Próximos 7 días"
@@ -29,7 +29,7 @@ CÓMO SE USA
 - Anotar visitas de días anteriores: cambia "Fecha de las visitas que anotes" y marca cada estanco.
   Pulsa "Volver a hoy" al terminar.
 - Mapa: colores según el estado. Elige una zona para ver la ruta numerada; toca un número para
-  ver y anotar ese estanco abajo.
+  ver y anotar ese estanco abajo. El botón CP muestra los bordes de los códigos postales.
 - Cerca de mí: estancos pendientes más cercanos según el GPS.
 - Datos: estadísticas, sincronización, mapa sin conexión, exportar a Excel y copias de seguridad.
 
