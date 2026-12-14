@@ -1,37 +1,51 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 1.6)
+RUTAS DE ESTANCOS – Instrucciones (versión 2.0)
 
 QUÉ ES
-Una app para el móvil con 654 estancos repartidos en 20 zonas (4 semanas, de lunes a viernes).
+Una app para el móvil con los estancos de Madrid repartidos en 20 zonas (4 semanas, de lunes a viernes).
 Cada zona es un día de trabajo con estancos cercanos entre sí, en el orden de ruta sugerido.
+Los estancos de Domingo aparecen en gris al final de cada zona: no entran en tu ruta ni en tus cifras.
 
 CÓMO SE USA
-- Zonas: toca una zona y verás sus estancos en orden (1, 2, 3...).
-  Por cada estanco pulsa: ✅ Compró / ❌ No compró / 🤔 Duda / 🔒 Cerrado.
-  Para deshacer, toca otra vez el mismo botón y vuelve a "pendiente".
-  📝 Nota: para apuntar lo que quieras (se guarda sola mientras escribes).
-  👤 Contacto: nombre, teléfono y otros datos. El teléfono se puede pulsar para llamar.
-  🧭 Ir: abre Google Maps para llegar.
-  El desplegable "Zona X" sirve para pasar un estanco a otro día.
-- Buscador: por número de estanco (280332 o solo 332), calle, nombre de contacto o teléfono.
-  El botón 123 / ABC cambia entre teclado numérico y normal.
-- Anotar visitas de días anteriores: en Zonas, cambia "Fecha de las visitas que anotes"
-  al día en que fuiste, busca cada estanco y marca su estado. Arriba aparece un aviso
-  amarillo; pulsa "Volver a hoy" al terminar. Cada estanco visitado muestra su fecha (📅)
-  y se puede corregir ahí mismo.
-- Mapa: todos los estancos con colores según su estado. Elige una zona arriba para ver la ruta.
-- Cerca de mí: usa el GPS para mostrar los estancos pendientes más cercanos.
-- Datos: estadísticas, exportar a Excel, copias de seguridad y fecha de inicio del plan.
+- Inicio (Zonas): arriba salen "Hoy toca volver" (visitas que tocan hoy o atrasadas), "Próximos 7 días"
+  y "Traspasos" (estancos a los que hay que volver a contactar con el nuevo dueño).
+- Toca una zona y verás sus estancos en orden (1, 2, 3...). Por cada estanco:
+    Compró / No compró / Duda / Traspaso / Cerrado
+  y debajo, con un toque, el motivo:
+    No compró → Solo trabaja con Logista, Somos caros, No le interesa, Otro distribuidor
+    Duda      → Mirará catálogo, Jefe ausente, Volver otro día
+    Cerrado   → Cerrado a esa hora, Vacaciones, Cierre definitivo
+  Se puede visitar el mismo estanco varias veces: cada visita queda en su "Historial" con fecha,
+  resultado y motivo. Tocar otra vez el mismo botón el mismo día quita esa visita.
+- Próxima visita: fecha para volver (+1, +7, +14, +30 días) y qué llevar (mecheros de regalo,
+  catálogo, muestras...). Cuando vuelvas y anotes la visita, lo que llevaste queda en el historial.
+- Contacto: nombre, teléfono y otros datos. Botones para llamar y para abrir WhatsApp.
+- Horario: horario de apertura del estanco (mañanas, tardes o partido).
+  En la zona, "Ordenar por horario" recoloca la ruta para llegar cuando está abierto
+  y muestra la hora aproximada de llegada a cada uno.
+- Nota, Ir (abre Google Maps) y "Zona X" para pasar un estanco a otro día.
+- Añadir: botón "+" para dar de alta estancos nuevos o tiendas que no son estancos (CBD, grow shop...),
+  con la ubicación del GPS ("Estoy aquí") o eligiéndola en el mapa. Entran en la ruta de su zona.
+- Buscador: por número de estanco (280332 o solo 332), calle, nombre, contacto o teléfono.
+- Anotar visitas de días anteriores: cambia "Fecha de las visitas que anotes" y marca cada estanco.
+  Pulsa "Volver a hoy" al terminar.
+- Mapa: colores según el estado. Elige una zona para ver la ruta numerada; toca un número para
+  ver y anotar ese estanco abajo.
+- Cerca de mí: estancos pendientes más cercanos según el GPS.
+- Datos: estadísticas, sincronización, mapa sin conexión, exportar a Excel y copias de seguridad.
 
 SIN INTERNET
-La app se abre y funciona sin conexión (anotar, listas, GPS, buscar). El fondo del mapa
-(las calles) necesita internet la primera vez; sin conexión se ven los barrios y los puntos.
-Consejo: abre por la mañana con wifi el mapa de la zona del día y quedará guardado.
+La app funciona entera sin conexión. Para tener también las calles del mapa sin conexión:
+Datos → "Descargar mapa de todas las zonas" (unos 30 MB, mejor con wifi, solo una vez).
 Cuando haya una versión nueva aparecerá el aviso "Hay una versión nueva": tócalo.
 
+SINCRONIZACIÓN (Google Sheets y dos móviles)
+Si se configura (ver la carpeta Sincronizacion_Google_Sheets), los datos se envían solos a una hoja
+de Google con estadísticas y gráficos, y los dos móviles del comercial comparten los mismos datos.
+En los dos móviles hay que poner la misma dirección y el mismo nombre (Datos → Sincronización).
+
 GUARDAR LOS DATOS
-Todo se guarda solo en el móvil. Aun así, cada viernes pulsa en Datos →
-"Descargar copia de seguridad" y envíatela por WhatsApp o email.
-Un punto rojo en la pestaña Datos avisa cuando llevas más de una semana sin copia.
+Todo se guarda solo en el móvil (y en la hoja de Google si está la sincronización).
+Sin sincronización: cada viernes, Datos → "Descargar copia de seguridad" y envíatela.
 
 IMPORTAR DATOS (otro móvil, o visitas antiguas)
 Datos → "Importar / restaurar copia" → elige el archivo .json →

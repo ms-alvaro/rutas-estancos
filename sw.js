@@ -1,7 +1,8 @@
 /* Rutas de Estancos – funcionamiento sin conexión.
    La app se abre siempre desde la copia guardada en el móvil (al instante, con o sin cobertura)
    y, si hay internet, se actualiza en segundo plano para la próxima vez. */
-const C = 'estancos-app-v3', T = 'estancos-tiles-v1';
+const C = 'estancos-app-v4';
+// El mapa descargado se guarda aparte ('estancos-mapa-v1') y lo gestiona la propia app: no se toca aquí.
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon.png'];
 
 self.addEventListener('install', e => {
@@ -12,12 +13,11 @@ self.addEventListener('install', e => {
   );
 });
 
+// borra copias de versiones anteriores (la versión vieja puede recrear la suya mientras se actualiza)
+const purge = () => caches.keys().then(ks => Promise.all(ks.filter(k => (k.startsWith('estancos-app-') && k !== C) || k === 'estancos-tiles-v1').map(k => caches.delete(k))));
+
 self.addEventListener('activate', e => {
-  e.waitUntil(
-    caches.keys()
-      .then(ks => Promise.all(ks.filter(k => k.startsWith('estancos-app-') && k !== C).map(k => caches.delete(k))))
-      .then(() => self.clients.claim())
-  );
+  e.waitUntil(purge().then(() => self.clients.claim()));
 });
 
 async function refresh(req, cache, cached) {
@@ -52,24 +52,9 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET') return;
   const u = new URL(req.url);
 
-  // Teselas del mapa: se guardan según se van viendo, y luego se sirven guardadas.
-  if (u.hostname.endsWith('tile.openstreetmap.org')) {
-    e.respondWith(caches.open(T).then(async c => {
-      const r = await c.match(req);
-      if (r) return r;
-      try {
-        const n = await fetch(req);
-        if (n.ok || n.type === 'opaque') c.put(req, n.clone());
-        return n;
-      } catch (err) {
-        return new Response('', { status: 504 });
-      }
-    }));
-    return;
-  }
-
   // La app: primero la copia guardada; la red solo para actualizar en segundo plano.
   if (u.origin === location.origin) {
+    if (req.mode === 'navigate') purge();
     e.respondWith(caches.open(C).then(async cache => {
       const cached = await cache.match(req, { ignoreSearch: true });
       if (cached) {
