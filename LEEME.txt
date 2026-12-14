@@ -1,4 +1,4 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 2.6)
+RUTAS DE ESTANCOS – Instrucciones (versión 2.7)
 
 QUÉ ES
 Una app para el móvil con los estancos de Madrid repartidos en 20 zonas: una zona por día de trabajo, de lunes a viernes.
@@ -34,7 +34,14 @@ CÓMO SE USA
   Pulsa "Volver a hoy" al terminar.
 - Mapa: colores según el estado. Elige una zona para ver la ruta numerada; toca un número para
   ver y anotar ese estanco abajo. El botón CP muestra los bordes de los códigos postales.
-- Cerca de mí: estancos pendientes más cercanos según el GPS.
+- Cerca de mí: «Buscar cerca de mí» enseña en el mapa los 25 más cercanos según el GPS; el botón «Lista» los muestra como tarjetas.
+- Ruta a medida (en Cerca de mí): eliges desde dónde sales (donde estás, un punto del mapa o un estanco), cuántos estancos
+  quieres visitar y cuáles incluir (pendientes, cerrados, duda porque faltaba el jefe, compró, etc.). La app coge los más
+  cercanos, los ordena para andar lo mínimo respetando horarios y cuándo está el jefe, y la enseña en el mapa y en lista.
+- Jefe y grupo (en cada estanco): días y horas en que está el jefe, y grupo o mismo dueño. En un grupo se marca dónde se
+  habla con el jefe y los demás estancos del grupo salen de las rutas.
+- Traspasos: salen en un montón; al tocarlo se abren todos.
+- Sincronización: todo (también festivos, días libres y la fecha de la zona 1) pasa solo al otro móvil al salir de la app.
 - Datos: estadísticas, sincronización, mapa sin conexión, exportar a Excel y copias de seguridad.
 
 SIN INTERNET
