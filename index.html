@@ -747,6 +747,12 @@ td:first-child,th:first-child{text-align:left}
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(76px + env(safe-area-inset-bottom));background:#1d2430;color:#fff;padding:9px 14px;border-radius:20px;font-size:14px;z-index:2000;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.show{opacity:.95}
 .hidden{display:none!important}
+.fanot{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin:-2px 2px 10px}
+.fanot input{font-size:15px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;width:auto}
+.vdate{display:inline-flex;align-items:center;gap:3px}
+.vdate input{font-size:13px;padding:4px 6px;border:1px solid var(--line);border-radius:7px;width:auto;background:#fff;color:var(--ink)}
+.anotbar{margin-top:8px;background:#ffd76a;color:#3a2c00;border-radius:8px;padding:6px 9px;font-size:13px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.anotbar button{margin-left:auto;border:0;border-radius:6px;background:#3a2c00;color:#fff;padding:4px 9px;font-size:12.5px;font-weight:600}
 input[type=date]{font-size:16px;padding:9px;border:1px solid var(--line);border-radius:9px;width:100%}
 </style>
 </head>
@@ -819,6 +825,8 @@ function header(title,back){
   const all=DATA.stores, c=counts(all), n=all.length, done=n-c.pendiente;
   $('#hdr').innerHTML=`<h1>${back?'<button id="back">‹</button>':''}${esc(title)}</h1>
    <div class="prog"><span><b>${done}</b>/${n} visitados</span><span>✅ ${c.compro}</span><span>❌ ${c.no}</span><span>🤔 ${c.duda}</span><span>🔒 ${c.cerrado}</span></div>${barHTML(c,n)}`;
+  if(fechaAnot)$('#hdr').insertAdjacentHTML('beforeend',`<div class="anotbar">📅 Anotando visitas del <b>${fmtD(new Date(fechaAnot+'T12:00:00'))}</b> <button id="anothoy">Volver a hoy</button></div>`);
+  if($('#anothoy'))$('#anothoy').onclick=()=>{fechaAnot=null;toast('Anotando con fecha de hoy');render()};
   if(back)$('#back').onclick=back;
 }
 
@@ -835,13 +843,13 @@ function storeCard(s,extra){
    <button data-act="shownote">📝 Nota</button>
    ${view!=='mapa'?'<button data-act="onmap">🗺️ Mapa</button>':''}
    <select data-act="move" class="chip" aria-label="Mover a otra zona">${DATA.zones.map(q=>`<option value="${q.z}" ${q.z==z?'selected':''}>Zona ${q.z}</option>`).join('')}</select>
-   ${v.t?`<span class="when">${fmtTs(v.t)}</span>`:''}</div>
+   ${v.s?`<label class="when vdate">📅 <input type="date" data-act="fdate" value="${visitDate(v)}" max="${iso(new Date())}" aria-label="Fecha de visita"></label>`:(v.t?`<span class="when">${fmtTs(v.t)}</span>`:'')}</div>
   </div>`;
 }
 function fmtKm(k){return k<1?Math.round(k*1000)+' m':k.toFixed(1)+' km'}
 function setStatus(id,s){
   const v=db.v[id]||(db.v[id]={});
-  if(v.s===s){delete v.s;toast('Marcado como pendiente')}else{v.s=s;toast(ST[s].e+' '+ST[s].t)}
+  if(v.s===s){delete v.s;delete v.f;toast('Marcado como pendiente')}else{v.s=s;v.f=v.f&&v.s?v.f:fechaVisita();toast(ST[s].e+' '+ST[s].t+(fechaAnot?' · '+fmtD(new Date(v.f+'T12:00:00')):''))}
   v.t=Date.now();
   if(!v.s&&!v.n)delete db.v[id];
   save();
@@ -857,6 +865,7 @@ document.addEventListener('change',e=>{
   const b=e.target.closest('[data-act]'); if(!b)return;
   const id=b.closest('[data-id]').dataset.id;
   if(b.dataset.act==='note'){const v=db.v[id]||(db.v[id]={});v.n=b.value.trim();v.t=Date.now();if(!v.s&&!v.n)delete db.v[id];save();toast('Nota guardada')}
+  if(b.dataset.act==='fdate'){const v=db.v[id];if(v&&b.value){v.f=b.value;save();toast('Fecha de visita: '+fmtD(new Date(b.value+'T12:00:00')))}}
   if(b.dataset.act==='move'){const z=+b.value;if(z===S[id].z)delete db.moved[id];else db.moved[id]=z;save();toast('Movido a zona '+z);render()}
 });
 function refreshCard(id){
@@ -866,6 +875,9 @@ function refreshCard(id){
   if(view==='mapa'&&markers[id])styleMarker(id);
 }
 let curTitle='',curBack=null;
+let fechaAnot=null; // null = hoy; si no, fecha 'YYYY-MM-DD' para anotar visitas de días anteriores (solo esta sesión)
+function fechaVisita(){return fechaAnot||iso(new Date())}
+function visitDate(v){return v.f||(v.t?iso(new Date(v.t)):'')}
 function H(t,b){curTitle=t;curBack=b;header(t,b)}
 function mountCards(html,extras){
   $('#main').innerHTML=html;
@@ -878,9 +890,10 @@ function vZonas(){
   if(curZone)return vZona(curZone);
   H('Rutas de estancos');
   const tz=todayZone();
-  let h=`<input class="search" id="q" type="search" placeholder="🔎 Buscar calle o nº de estanco…" value="${esc(q)}">`;
+  let h=`<input class="search" id="q" type="search" inputmode="search" placeholder="🔎 Nº de estanco (ej. 280332) o calle…" value="${esc(q)}">
+  <div class="fanot"><span>📅 Fecha de las visitas que anotes:</span><input type="date" id="fanot" value="${fechaVisita()}" max="${iso(new Date())}"></div>`;
   if(q.trim().length>=2){
-    const t=norm(q);const res=DATA.stores.filter(s=>norm(s.d+' '+s.id+' '+s.b+' '+s.cp).includes(t)).slice(0,40);
+    const res=searchStores(q);
     h+=res.length?res.map(s=>storeCard(s,{showZone:true})).join(''):'<div class="empty">Sin resultados</div>';
     mountCards(h);bindQ();return;
   }
@@ -892,8 +905,18 @@ function vZonas(){
   }
   mountCards(h);bindQ();
 }
+function searchStores(q){
+  const t=norm(q).trim(),dig=t.replace(/\s/g,'');
+  if(/^\d+$/.test(dig)){
+    const rank=s=>s.id===dig?0:s.id.endsWith(dig)?1:s.id.includes(dig)?2:s.cp.includes(dig)?3:norm(s.d).includes(dig)?4:9;
+    return DATA.stores.map(s=>[rank(s),s]).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]||a[1].id.localeCompare(b[1].id)).slice(0,40).map(x=>x[1]);
+  }
+  return DATA.stores.filter(s=>norm(s.d+' '+s.id+' '+s.b+' '+s.cp+' '+s.m).includes(t)).slice(0,40);
+}
 function norm(s){return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
-function bindQ(){const i=$('#q');i.oninput=()=>{q=i.value;const pos=i.selectionStart;vZonas();const j=$('#q');j.focus();j.setSelectionRange(pos,pos)}}
+function bindQ(){
+  const f=$('#fanot');if(f)f.onchange=()=>{const v=f.value;fechaAnot=(!v||v===iso(new Date()))?null:v;toast(fechaAnot?'Lo que anotes ahora quedará con fecha '+fmtD(new Date(v+'T12:00:00')):'Anotando con fecha de hoy');header(curTitle,curBack)};
+  const i=$('#q');i.oninput=()=>{q=i.value;const pos=i.selectionStart;vZonas();const j=$('#q');j.focus();j.setSelectionRange(pos,pos)}}
 function zoneRow(z,today){
   const list=storesIn(z.z),c=counts(list),n=list.length,done=n-c.pendiente;
   return `<div class="card ${today?'today':''}" onclick="openZone(${z.z})"><div class="zrow">
@@ -1015,9 +1038,9 @@ function vDatos(){
   $('#reset').onclick=()=>{if(confirm('¿Seguro? Se borrarán TODAS las anotaciones de este móvil.')&&confirm('Última confirmación: esto no se puede deshacer. Si no tienes copia, cancela.')){db={v:{},moved:{},start:db.start};save();render()}};
 }
 function exportCSV(){
-  const head=['Zona','Fecha prevista','Orden ruta','Nº expendeduría','Dirección','CP','Municipio','Barrio','Estado','Nota','Fecha anotación','Latitud','Longitud'];
+  const head=['Zona','Fecha prevista','Orden ruta','Nº expendeduría','Dirección','CP','Municipio','Barrio','Estado','Fecha visita','Nota','Fecha anotación','Latitud','Longitud'];
   const rows=[head];
-  DATA.zones.forEach(z=>storesIn(z.z).forEach((s,i)=>{const v=db.v[s.id]||{};rows.push([z.z,iso(dayDate(z.z)),i+1,s.id,s.d,s.cp,s.m,s.b,ST[st(s.id)].t,v.n||'',v.t?new Date(v.t).toLocaleString('es-ES'):'',String(s.la).replace('.',','),String(s.lo).replace('.',',')])}));
+  DATA.zones.forEach(z=>storesIn(z.z).forEach((s,i)=>{const v=db.v[s.id]||{};rows.push([z.z,iso(dayDate(z.z)),i+1,s.id,s.d,s.cp,s.m,s.b,ST[st(s.id)].t,v.s?visitDate(v):'',v.n||'',v.t?new Date(v.t).toLocaleString('es-ES'):'',String(s.la).replace('.',','),String(s.lo).replace('.',',')])}));
   const csv='﻿'+rows.map(r=>r.map(x=>{x=String(x);return /[;"\n]/.test(x)?'"'+x.replace(/"/g,'""')+'"':x}).join(';')).join('\r\n');
   download('estancos_'+iso(new Date())+'.csv',csv,'text/csv;charset=utf-8');
 }

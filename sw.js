@@ -1,4 +1,4 @@
-const C='estancos-app-v1',T='estancos-tiles-v1';
+const C='estancos-app-v2',T='estancos-tiles-v1';
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(['./','index.html','manifest.webmanifest','icon.png'])));self.skipWaiting()});
 self.addEventListener('activate',e=>self.clients.claim());
 self.addEventListener('fetch',e=>{

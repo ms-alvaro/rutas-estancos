@@ -10,6 +10,10 @@ CÓMO SE USA
   Si te equivocas, toca otra vez el mismo botón y vuelve a "pendiente".
   📝 Nota: para apuntar lo que quieras. 🧭 Ir: abre Google Maps para llegar.
   El desplegable "Zona X" sirve para pasar un estanco a otro día.
+- Anotar visitas de días anteriores: en Zonas, cambia "Fecha de las visitas que anotes"
+  al día en que fuiste, busca cada estanco por su número (ej. 280332) y marca su estado.
+  Arriba aparece un aviso amarillo; pulsa "Volver a hoy" al terminar.
+  Cada estanco visitado muestra su fecha de visita (📅) y se puede corregir ahí mismo.
 - Mapa: todos los estancos con colores según su estado. Elige una zona arriba para ver la ruta.
 - Cerca de mí: usa el GPS para mostrar los estancos pendientes más cercanos.
 - Datos: estadísticas, exportar a Excel, copia de seguridad y fecha de inicio del plan.
