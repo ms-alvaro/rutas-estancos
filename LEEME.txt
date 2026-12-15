@@ -1,4 +1,4 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 3.6)
+RUTAS DE ESTANCOS – Instrucciones (versión 3.7)
 
 QUÉ ES
 Una app para el móvil con los estancos de Madrid repartidos en 20 zonas: una zona por día de trabajo, de lunes a viernes.
@@ -149,3 +149,11 @@ NOVEDADES DE LA VERSIÓN 3.6
   sitio con "Estoy aquí" o "Elegir en el mapa". Al guardar, el estanco vuelve a la ruta en su
   sitio nuevo. La corrección se comparte entre los móviles y se puede deshacer
   ("Volver a la dirección de la lista").
+
+NOVEDADES DE LA VERSIÓN 3.7
+- Lista contrastada con el registro oficial de expendedurías activas (15 de diciembre de 2026).
+- Dos estancos se han mudado y pasan a su dirección oficial:
+    nº 280219: de Calle Don Ramón de la Cruz 93 a Calle Alcalá 125 (zona 8).
+    nº 280804: de Calle Romero Robledo 9 a Calle San Bernardo 66 (pasa de la zona 16 a la 15).
+  Aunque estuvieran anotados como cerrados en el local antiguo, vuelven a salir en la ruta.
+- Direcciones corregidas: nº 281362 (Carretera del Plantío 74), nº 280828 y nº 280886 (erratas).
