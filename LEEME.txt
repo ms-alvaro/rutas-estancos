@@ -1,4 +1,4 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 2.9)
+RUTAS DE ESTANCOS – Instrucciones (versión 3.0)
 
 QUÉ ES
 Una app para el móvil con los estancos de Madrid repartidos en 20 zonas: una zona por día de trabajo, de lunes a viernes.
@@ -88,3 +88,27 @@ NOVEDAD DE LA VERSIÓN 2.9
 - Calendario en Ajustes: se ve el mes entero. En verde, los días con ruta y su zona; en rosa, los
   festivos y días libres. Toca un día para cambiarlo y usa las flechas para pasar de mes.
 - En Hoy: "Hoy no trabajo" marca el día como libre y corre las zonas; "Hoy sí trabajo" lo deshace.
+
+NOVEDADES DE LA VERSIÓN 3.0 (la ruta de hoy)
+- "Empezar ruta" pregunta antes tres cosas: a qué hora sales, desde dónde (desde donde estás o ya
+  en la zona) y a quién visitas (los pendientes y, si quieres, también dudas, no compraron o
+  compraron). Si no quieres cambiar nada, pulsa Empezar.
+- Los números de la ruta son el orden de visita: el 1 es el siguiente.
+- La hora de salida no es la de llegada: la llegada al primero cuenta el trayecto desde donde estás.
+- Al anotar una visita, la ruta se reordena sola desde ese estanco y desde la hora que es. Si
+  visitas el 8 en vez del 1, el resto se recoloca a partir del 8.
+- Al tocar "Ir" en un estanco, ese pasa a ser el siguiente y las horas se recalculan.
+- Para quitar un estanco de la ruta de hoy, deslízalo hacia la izquierda (o Más → "Quitar de hoy").
+  Sigue pendiente para otro día. Sale "Deshacer" y, si hay otro pendiente a menos de 6 km, "Añadir otro" con la distancia.
+- "Cambiar" (arriba, en la zona) vuelve a las preguntas y permite terminar la ruta de hoy.
+- Para mover una parada, mantenla pulsada y arrástrala arriba o abajo. Desde ese momento manda tu
+  orden ("orden a mano"); "Orden automático" vuelve a ordenar por horarios.
+- "Añadir parada" (al final de la ruta): busca por número, calle o nombre, elige en el mapa o,
+  si no está en la lista, añádelo como nuevo. Los nuevos salen en Ajustes → "añadidos" para revisarlos.
+- Horarios: la ruta evita llegar a un estanco cerrado y procura no llegar con menos de 45 minutos
+  antes del cierre. Si aun así vas justo (menos de 30 minutos), la tarjeta lo avisa en amarillo.
+- Si un estanco ya se visitó otro día, la tarjeta muestra "La última vez: ..." con su color y los
+  botones quedan sin marcar hasta que anotes la visita de hoy.
+- Más → "Comercial": dice quién lleva el estanco (tú, Domingo, Lito...). Los de otro comercial no
+  entran en tus rutas; los de otro que pases a "Yo" sí. También puedes meter uno ajeno en la ruta
+  de un día con "Añadir parada" sin cambiar de quién es.
