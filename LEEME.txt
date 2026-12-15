@@ -1,4 +1,4 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 3.7)
+RUTAS DE ESTANCOS – Instrucciones (versión 3.8)
 
 QUÉ ES
 Una app para el móvil con los estancos de Madrid repartidos en 20 zonas: una zona por día de trabajo, de lunes a viernes.
@@ -157,3 +157,8 @@ NOVEDADES DE LA VERSIÓN 3.7
     nº 280804: de Calle Romero Robledo 9 a Calle San Bernardo 66 (pasa de la zona 16 a la 15).
   Aunque estuvieran anotados como cerrados en el local antiguo, vuelven a salir en la ruta.
 - Direcciones corregidas: nº 281362 (Carretera del Plantío 74), nº 280828 y nº 280886 (erratas).
+
+NOVEDADES DE LA VERSIÓN 3.8
+- Los dos estancos mudados (nº 280219 y nº 280804) aparecen como sin visitar: ya no se muestra
+  "La última vez… Cerrado", porque esa visita fue en el local antiguo. Lo anotado no se borra:
+  sigue en el historial de la ficha (Más), marcado como "en el local antiguo".
