@@ -1,4 +1,4 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 3.1)
+RUTAS DE ESTANCOS – Instrucciones (versión 3.2)
 
 QUÉ ES
 Una app para el móvil con los estancos de Madrid repartidos en 20 zonas: una zona por día de trabajo, de lunes a viernes.
@@ -112,3 +112,11 @@ NOVEDADES DE LA VERSIÓN 3.0 (la ruta de hoy)
 - Más → "Comercial": dice quién lleva el estanco (tú, Domingo, Lito...). Los de otro comercial no
   entran en tus rutas; los de otro que pases a "Yo" sí. También puedes meter uno ajeno en la ruta
   de un día con "Añadir parada" sin cambiar de quién es.
+
+NOVEDADES DE LA VERSIÓN 3.2
+- La ruta de hoy se comparte entre tus móviles: si la empiezas, cambias el orden, quitas o añades
+  una parada en uno, el otro la recibe en unos segundos (al abrir la app, o cada medio minuto).
+- Al abrir la app con cobertura aparece un momento "Poniendo al día…" mientras recibe los últimos
+  cambios del otro móvil. Sin cobertura no espera: funciona con lo que tiene guardado.
+- En Hoy, los "Traspasos" por contactar se abren y cierran como el resto de apartados.
+- Vídeo de ayuda: "Como_usar_la_app.mp4" explica la app paso a paso.
