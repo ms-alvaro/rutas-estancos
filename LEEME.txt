@@ -1,4 +1,4 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 3.3)
+RUTAS DE ESTANCOS – Instrucciones (versión 3.4)
 
 QUÉ ES
 Una app para el móvil con los estancos de Madrid repartidos en 20 zonas: una zona por día de trabajo, de lunes a viernes.
@@ -124,3 +124,10 @@ NOVEDADES DE LA VERSIÓN 3.2
 NOVEDADES DE LA VERSIÓN 3.3
 - En una zona, "Pendientes" pasa a llamarse "Por visitar" y explica debajo qué incluye: los que
   nunca se han visitado, los que estaban cerrados y los de volver a hablar con el jefe.
+
+NOVEDADES DE LA VERSIÓN 3.4
+- "Empezar ruta" pregunta también cómo vas: Andando, Metro o Coche. Con eso calcula las horas de
+  llegada, y el botón "Ir" abre Google Maps ya en ese modo (a pie, transporte público o coche).
+  La app recuerda lo que elegiste la última vez en cada zona. Se cambia en "Cambiar".
+- En Metro, el botón "Ruta" de arriba lleva solo a la siguiente parada (Google Maps no admite
+  varias paradas en transporte público).
