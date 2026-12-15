@@ -1,4 +1,4 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 3.0)
+RUTAS DE ESTANCOS – Instrucciones (versión 3.1)
 
 QUÉ ES
 Una app para el móvil con los estancos de Madrid repartidos en 20 zonas: una zona por día de trabajo, de lunes a viernes.
