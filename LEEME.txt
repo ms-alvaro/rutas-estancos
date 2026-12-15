@@ -1,9 +1,9 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 2.7)
+RUTAS DE ESTANCOS – Instrucciones (versión 2.8)
 
 QUÉ ES
 Una app para el móvil con los estancos de Madrid repartidos en 20 zonas: una zona por día de trabajo, de lunes a viernes.
 Los festivos y los días libres no cuentan: la zona pasa al siguiente día de trabajo.
-Para apuntar un día libre: Datos → "Días sin ruta" → elige la fecha → "Día libre".
+Para apuntar un día libre: Ajustes (la rueda de arriba a la derecha) → "Días sin ruta" → elige la fecha → "Día libre".
 La ruta de cada día se ordena sola según el horario de cada estanco (los que cierran a las 14:00 van primero).
 Un estanco que encontraste cerrado sigue como pendiente: hay que volver en su horario.
 Cada zona es un día de trabajo con estancos cercanos entre sí, en el orden de ruta sugerido.
@@ -42,30 +42,42 @@ CÓMO SE USA
   habla con el jefe y los demás estancos del grupo salen de las rutas.
 - Traspasos: salen en un montón; al tocarlo se abren todos.
 - Sincronización: todo (también festivos, días libres y la fecha de la zona 1) pasa solo al otro móvil al salir de la app.
-- Datos: estadísticas, sincronización, mapa sin conexión, exportar a Excel y copias de seguridad.
+- Ajustes (rueda de arriba a la derecha): estadísticas, sincronización, mapa sin conexión, exportar a Excel y copias de seguridad.
 
 SIN INTERNET
 La app funciona entera sin conexión. Para tener también las calles del mapa sin conexión:
-Datos → "Descargar mapa de todas las zonas" (unos 30 MB, mejor con wifi, solo una vez).
+Ajustes (la rueda de arriba a la derecha) → "Descargar mapa de todas las zonas" (unos 30 MB, mejor con wifi, solo una vez).
 Las versiones nuevas se instalan solas (al abrir la app o al volver a ella), sin perder nada.
 
 SINCRONIZACIÓN (Google Sheets y dos móviles)
 Si se configura (ver la carpeta Sincronizacion_Google_Sheets), los datos se envían solos a una hoja
 de Google con estadísticas y gráficos, y los dos móviles del comercial comparten los mismos datos.
-En los dos móviles hay que poner la misma dirección y el mismo nombre (Datos → Sincronización).
+En los dos móviles hay que poner la misma dirección y el mismo nombre (Ajustes (la rueda de arriba a la derecha) → Sincronización).
 
 GUARDAR LOS DATOS
 Todo se guarda solo en el móvil (y en la hoja de Google si está la sincronización).
-Sin sincronización: cada viernes, Datos → "Descargar copia de seguridad" y envíatela.
+Sin sincronización: cada viernes, Ajustes (la rueda de arriba a la derecha) → "Descargar copia de seguridad" y envíatela.
 
 IMPORTAR DATOS (otro móvil, o visitas antiguas)
-Datos → "Importar / restaurar copia" → elige el archivo .json →
+Ajustes (la rueda de arriba a la derecha) → "Importar / restaurar copia" → elige el archivo .json →
   · Combinar: añade lo del archivo sin borrar nada de este móvil (lo normal).
   · Sustituir todo: deja el móvil exactamente como el archivo.
-Si te equivocas: Datos → "Deshacer última restauración o borrado".
+Si te equivocas: Ajustes (la rueda de arriba a la derecha) → "Deshacer última restauración o borrado".
 IMPORTANTE: no borres los datos de navegación del navegador, o se perderán las anotaciones.
 En iPhone usa siempre el icono de la pantalla de inicio (Safari guarda los datos aparte).
 
 INSTALAR EN EL MÓVIL
 Abre el enlace de la app en el navegador (Safari en iPhone, Chrome en Android) y elige
 "Añadir a pantalla de inicio". Quedará como una app con su icono.
+
+NOVEDADES DE LA VERSIÓN 2.8 (más sencilla)
+- Abajo hay tres pestañas: Hoy, Mapa y Cerca de mí. Lo de "Datos" está en la rueda de arriba a la derecha.
+- Hoy: arriba sale la zona del día con un botón para empezar. Seguimientos, plan del mes y
+  "anotar visitas de otro día" están plegados: se abren al tocarlos.
+- Cada estanco enseña Ir, Nota y Más. En "Más" están contacto, próxima visita, horario,
+  jefe y grupo, visitas, mapa, cambiar de zona y la fecha de la visita.
+- Al marcar Duda → "Jefe ausente", la app pregunta sola cuándo está el jefe.
+- Ruta a medida: solo desde dónde sales y cuántos estancos. El resto está en "Opciones avanzadas".
+- Registro de uso: la app guarda qué botones se usan, a qué hora se anota cada visita y dónde
+  (GPS), para ajustar las rutas y las horas de llegada. Se envía con la sincronización y
+  se puede apagar en Ajustes → "Registro de uso".
