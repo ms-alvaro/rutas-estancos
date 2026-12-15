@@ -1,4 +1,4 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 2.8)
+RUTAS DE ESTANCOS – Instrucciones (versión 2.9)
 
 QUÉ ES
 Una app para el móvil con los estancos de Madrid repartidos en 20 zonas: una zona por día de trabajo, de lunes a viernes.
@@ -81,3 +81,10 @@ NOVEDADES DE LA VERSIÓN 2.8 (más sencilla)
 - Registro de uso: la app guarda qué botones se usan, a qué hora se anota cada visita y dónde
   (GPS), para ajustar las rutas y las horas de llegada. Se envía con la sincronización y
   se puede apagar en Ajustes → "Registro de uso".
+
+NOVEDAD DE LA VERSIÓN 2.9
+- En Ajustes, toca una cifra (compraron, no compraron, en duda, traspasos, cerrados, visitados)
+  o un motivo y sale la lista de esos estancos. Toca uno y se abre su ficha ahí mismo.
+- Calendario en Ajustes: se ve el mes entero. En verde, los días con ruta y su zona; en rosa, los
+  festivos y días libres. Toca un día para cambiarlo y usa las flechas para pasar de mes.
+- En Hoy: "Hoy no trabajo" marca el día como libre y corre las zonas; "Hoy sí trabajo" lo deshace.
