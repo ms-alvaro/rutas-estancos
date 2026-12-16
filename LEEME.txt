@@ -1,4 +1,4 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 3.9)
+RUTAS DE ESTANCOS – Instrucciones (versión 3.10)
 
 QUÉ ES
 Una app para el móvil con los estancos de Madrid repartidos en 20 zonas: una zona por día de trabajo, de lunes a viernes.
@@ -186,3 +186,15 @@ NOVEDADES DE LA VERSIÓN 3.9
 - La ruta de hoy también se ordena con los tiempos por calles cuando están descargados.
 - Con cobertura, la app deja descargados los tiempos y el recorrido por calles de la zona de
   hoy y de las dos siguientes, para que se vean aunque luego falte la cobertura.
+
+NOVEDADES DE LA VERSIÓN 3.10
+- Franja negra "EN RUTA" arriba, en todas las pantallas, mientras hay una ruta de hoy en marcha.
+  Lleva un botón rojo "Terminar" para terminar la ruta de hoy.
+- Ruta de hoy: si la ruta se empezó con una versión anterior, los estancos ya visitados hoy
+  también aparecen en su sitio, atenuados y con su número.
+- Mapa de una zona con ruta de hoy: se ven todos los estancos de la zona. Con número, los de
+  la ruta; atenuados, los ya visitados hoy (con su color); sin número, los que no entran hoy.
+- Mapa de todas las zonas: siempre se ve el número de cada zona (en negro). Al tocarlo se
+  abre su lista. El botón "Zonas" sigue coloreando los estancos por zona.
+- Notas: cada apunte nuevo se guarda en su propia línea con la fecha en que se escribió.
+- Ruta de hoy: los ya visitados salen recogidos en una línea; al tocarlos se abren enteros.
