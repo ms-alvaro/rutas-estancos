@@ -1,4 +1,4 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 3.15)
+RUTAS DE ESTANCOS – Instrucciones (versión 3.16)
 
 QUÉ ES
 Una app para el móvil con los estancos de Madrid repartidos en 30 zonas: una zona por día de trabajo, de lunes a viernes.
@@ -265,3 +265,16 @@ NOVEDADES DE LA VERSIÓN 3.14
 NOVEDADES DE LA VERSIÓN 3.15
 - Sincronización más segura: si no se puede leer la hoja, el móvil no envía nada y lo vuelve a intentar.
   Antes, un móvil recién instalado podía dejar vacía la copia de la hoja.
+
+NOVEDADES DE LA VERSIÓN 3.16
+- En el resumen de hoy, al tocar un estanco salen su nota, contacto, jefe y próxima visita. Al deslizar
+  o tocar en otro sitio vuelve a quedar compacto.
+- Hoy, el Mapa y la lista de cada zona usan siempre el mismo orden y los mismos números: al ordenar por
+  horario, cambiar la hora de salida, mover una parada o anotar una visita, cambian los tres a la vez.
+  Al empezar la ruta se propone la hora de salida que hayas puesto en Hoy.
+- Al mantener pulsada una parada para moverla, se queda siempre debajo del dedo (antes, al
+  encoger la lista, se iba a otro sitio). Si solo queda una por
+  visitar, lo dice; y si se suelta en el mismo sitio, no cambia nada.
+- Zonas rehechas: de 30 a 27. Cada estanco que dijo que no tiene un sustituto cercano en su zona.
+- Los que no compraron vuelven a salir en la ruta. Para no ir a uno, deslízalo a la izquierda; para
+  quitarlos todos, desmarca «No compraron» al empezar la ruta.
