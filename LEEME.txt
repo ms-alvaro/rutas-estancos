@@ -1,7 +1,7 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 3.12)
+RUTAS DE ESTANCOS – Instrucciones (versión 3.13)
 
 QUÉ ES
-Una app para el móvil con los estancos de Madrid repartidos en 20 zonas: una zona por día de trabajo, de lunes a viernes.
+Una app para el móvil con los estancos de Madrid repartidos en 30 zonas: una zona por día de trabajo, de lunes a viernes.
 Los festivos y los días libres no cuentan: la zona pasa al siguiente día de trabajo.
 Para apuntar un día libre: Ajustes (la rueda de arriba a la derecha) → "Días sin ruta" → elige la fecha → "Día libre".
 La ruta de cada día se ordena sola según el horario de cada estanco (los que cierran a las 14:00 van primero).
@@ -34,7 +34,8 @@ CÓMO SE USA
   Pulsa "Volver a hoy" al terminar.
 - Mapa: colores según el estado. Elige una zona para ver la ruta numerada; toca un número para
   ver y anotar ese estanco abajo. El botón CP muestra los bordes de los códigos postales.
-- Cerca de mí: «Buscar cerca de mí» enseña en el mapa los 25 más cercanos según el GPS; el botón «Lista» los muestra como tarjetas.
+- Cerca de mí: «Buscar cerca de mí» enseña ahí mismo el mapa y la lista de los más cercanos según el GPS.
+  «Empezar ruta» los convierte en la ruta de hoy, en el mejor orden desde donde estás.
 - Ruta a medida (en Cerca de mí): eliges desde dónde sales (donde estás, un punto del mapa o un estanco), cuántos estancos
   quieres visitar y cuáles incluir (pendientes, cerrados, duda porque faltaba el jefe, compró, etc.). La app coge los más
   cercanos, los ordena para andar lo mínimo respetando horarios y cuándo está el jefe, y la enseña en el mapa y en lista.
@@ -217,10 +218,36 @@ NOVEDADES DE LA VERSIÓN 3.12
   ("Abierto hasta 20:30 · Ana (jefa) · Grupo Centro"). El detalle se ve al tocar "Más".
 - La nota sale recogida en una línea con el último apunte. Al tocarla se abre entera para
   leerla o escribir.
-- Grupos más a mano: debajo de Compró / No compró / Duda hay un botón "El jefe está en otro
-  estanco (grupo)". Se elige el grupo de una lista o se crea uno nuevo diciendo en qué estanco
+- Grupos más a mano: en la ficha, junto a "Ir" y "Nota", hay un botón "Grupo" para cuando el
+  jefe está en otro estanco. Se elige el grupo de una lista o se crea uno nuevo diciendo en qué estanco
   está el jefe (buscándolo o tocándolo en el mapa). Ese estanco sale de las rutas y solo se
   visita el del jefe.
 - En la pantalla de inicio hay un apartado "Grupos" con cada grupo y sus estancos.
 - Al pulsar "Terminar", la ruta se termina en todos los móviles. Antes podía seguir saliendo
   en otro móvil que la tuviera abierta.
+
+NOVEDADES DE LA VERSIÓN 3.13
+- En el mapa de todas las zonas, al tocar el número de una zona sale su lista de estancos ahí
+  mismo, sin salir del mapa, y el mapa se acerca a esa zona. Al cerrar la lista vuelve al
+  mapa de todas las zonas. Al tocar un estanco se abre su ficha y el mapa se centra en él.
+- Con una hoja abierta (grupos, ruta, resumen...), el fondo ya no se mueve al deslizar.
+- En "Ajustes y datos", "compraron" cuenta a todos los que han comprado alguna vez y dice
+  cuántas compras suman. En su lista, cada estanco indica cuántas veces compró.
+- Los bordes de las zonas en el mapa son más limpios: ya no se pisan entre zonas, van
+  redondeados y los estancos muy apartados llevan su propio círculo.
+- Las horas de llegada en coche tienen en cuenta el tráfico habitual de cada zona según la
+  hora (de 8 a 14 h), medido con Google Maps zona a zona. Antes se usaba un margen fijo.
+- Si hoy ya hay visitas y no hay ruta en marcha, en inicio sale "Ver resumen de hoy".
+- En el mapa de una zona sale también su contorno, el mismo que en el mapa de todas.
+- Icono nuevo de la app (una ruta entre dos puntos). En el iPhone, para verlo hay que quitar
+  la app de la pantalla de inicio y volver a añadirla desde Safari.
+- 30 zonas en vez de 20, con menos estancos por día, para acabar hacia las 15:00 saliendo a
+  las 9:00. La vuelta completa son 30 días de trabajo; si no cabe en un mes, sigue en el siguiente.
+- Los viernes toca una de las cinco zonas más cortas, aunque haya festivos o días libres.
+- Las horas cuentan 14 minutos por visita (20 si el estanco ya ha comprado alguna vez), no 8.
+- "Cerca de mí" ya no salta a la pestaña Mapa: el mapa y la lista salen juntos en su pestaña. Con
+  "Empezar ruta" esos estancos pasan a ser la ruta de hoy, en la pestaña Hoy.
+- "Cerca de mí" dice si cada estanco estará abierto a la hora a la que llegarías. Al empezar la
+  ruta, los que encontrarías cerrados quedan fuera, aunque se pueden incluir.
+- Si en un día haces varias rutas, al terminar el resumen junta todas: el total del día y, de cada
+  ruta, su horario y sus visitas.
