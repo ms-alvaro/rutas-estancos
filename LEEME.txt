@@ -1,4 +1,4 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 3.11)
+RUTAS DE ESTANCOS – Instrucciones (versión 3.12)
 
 QUÉ ES
 Una app para el móvil con los estancos de Madrid repartidos en 20 zonas: una zona por día de trabajo, de lunes a viernes.
@@ -211,3 +211,16 @@ NOVEDADES DE LA VERSIÓN 3.11
 - Ruta de hoy: solo queda abierto un estanco ya visitado a la vez; al tocar otro, o fuera,
   se vuelve a recoger solo.
 - La pantalla ya no se amplía con doble toque ni pellizco; solo se amplía el mapa.
+
+NOVEDADES DE LA VERSIÓN 3.12
+- Ficha más sencilla: contacto, horario y grupo salen en una sola línea
+  ("Abierto hasta 20:30 · Ana (jefa) · Grupo Centro"). El detalle se ve al tocar "Más".
+- La nota sale recogida en una línea con el último apunte. Al tocarla se abre entera para
+  leerla o escribir.
+- Grupos más a mano: debajo de Compró / No compró / Duda hay un botón "El jefe está en otro
+  estanco (grupo)". Se elige el grupo de una lista o se crea uno nuevo diciendo en qué estanco
+  está el jefe (buscándolo o tocándolo en el mapa). Ese estanco sale de las rutas y solo se
+  visita el del jefe.
+- En la pantalla de inicio hay un apartado "Grupos" con cada grupo y sus estancos.
+- Al pulsar "Terminar", la ruta se termina en todos los móviles. Antes podía seguir saliendo
+  en otro móvil que la tuviera abierta.
