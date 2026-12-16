@@ -1,4 +1,4 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 3.10)
+RUTAS DE ESTANCOS – Instrucciones (versión 3.11)
 
 QUÉ ES
 Una app para el móvil con los estancos de Madrid repartidos en 20 zonas: una zona por día de trabajo, de lunes a viernes.
@@ -198,3 +198,16 @@ NOVEDADES DE LA VERSIÓN 3.10
   abre su lista. El botón "Zonas" sigue coloreando los estancos por zona.
 - Notas: cada apunte nuevo se guarda en su propia línea con la fecha en que se escribió.
 - Ruta de hoy: los ya visitados salen recogidos en una línea; al tocarlos se abren enteros.
+
+NOVEDADES DE LA VERSIÓN 3.11
+- Mapa de todas las zonas: cada zona lleva un contorno que envuelve a todos sus estancos.
+- Los números de zona se hacen más pequeños al alejar el mapa, para que no tapen los estancos.
+- Estanco 281347: la entrada está en Avenida del Monasterio de El Escorial 28 (en el registro
+  oficial figura como Monasterio de las Batuecas 15). Corregido según la nota de Alex.
+- Al terminar la ruta de hoy sale un resumen del día: todos los estancos visitados con su hora
+  y resultado, y tres cuentas: visitas, cuántos compraron y cuántos quedaron sin visitar.
+- La ruta de hoy incluye por defecto también a los que ya compraron o quedaron en duda otro
+  día. Se pueden quitar deslizando hacia la izquierda, como cualquier otro.
+- Ruta de hoy: solo queda abierto un estanco ya visitado a la vez; al tocar otro, o fuera,
+  se vuelve a recoger solo.
+- La pantalla ya no se amplía con doble toque ni pellizco; solo se amplía el mapa.
