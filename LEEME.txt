@@ -1,4 +1,4 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 3.13)
+RUTAS DE ESTANCOS – Instrucciones (versión 3.14)
 
 QUÉ ES
 Una app para el móvil con los estancos de Madrid repartidos en 30 zonas: una zona por día de trabajo, de lunes a viernes.
@@ -251,3 +251,13 @@ NOVEDADES DE LA VERSIÓN 3.13
   ruta, los que encontrarías cerrados quedan fuera, aunque se pueden incluir.
 - Si en un día haces varias rutas, al terminar el resumen junta todas: el total del día y, de cada
   ruta, su horario y sus visitas.
+
+NOVEDADES DE LA VERSIÓN 3.14
+- La ruta a medida sale dentro de "Cerca de mí", igual que "Buscar cerca de mí": mapa arriba,
+  lista abajo, si estarán abiertos al llegar y el botón "Empezar ruta". Ya no sale en Mapa.
+- En el mapa, al tocar el número de una zona el mapa se acerca a ella y la lista ocupa la mitad
+  de abajo, con los mismos números que el mapa. La X vuelve al mapa de todas las zonas.
+- El resumen de hoy y las demás hojas caben enteras en el iPhone (antes se cortaban por arriba) y se
+  pueden deslizar. El resumen se cierra también con la X o tocando fuera.
+- El borde de cada zona engloba todos sus estancos, también los apartados (zona 1: El Pardo, Aravaca y
+  Tres Cantos), y el de la zona elegida se ve más marcado. Se quita el texto de ayuda de abajo del mapa.
