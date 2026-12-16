@@ -1,4 +1,4 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 3.14)
+RUTAS DE ESTANCOS – Instrucciones (versión 3.15)
 
 QUÉ ES
 Una app para el móvil con los estancos de Madrid repartidos en 30 zonas: una zona por día de trabajo, de lunes a viernes.
@@ -261,3 +261,7 @@ NOVEDADES DE LA VERSIÓN 3.14
   pueden deslizar. El resumen se cierra también con la X o tocando fuera.
 - El borde de cada zona engloba todos sus estancos, también los apartados (zona 1: El Pardo, Aravaca y
   Tres Cantos), y el de la zona elegida se ve más marcado. Se quita el texto de ayuda de abajo del mapa.
+
+NOVEDADES DE LA VERSIÓN 3.15
+- Sincronización más segura: si no se puede leer la hoja, el móvil no envía nada y lo vuelve a intentar.
+  Antes, un móvil recién instalado podía dejar vacía la copia de la hoja.
