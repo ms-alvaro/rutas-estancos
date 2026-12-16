@@ -1,7 +1,7 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 3.16)
+RUTAS DE ESTANCOS – Instrucciones (versión 3.17)
 
 QUÉ ES
-Una app para el móvil con los estancos de Madrid repartidos en 30 zonas: una zona por día de trabajo, de lunes a viernes.
+Una app para el móvil con los estancos de Madrid repartidos en 27 zonas: una zona por día de trabajo, de lunes a viernes.
 Los festivos y los días libres no cuentan: la zona pasa al siguiente día de trabajo.
 Para apuntar un día libre: Ajustes (la rueda de arriba a la derecha) → "Días sin ruta" → elige la fecha → "Día libre".
 La ruta de cada día se ordena sola según el horario de cada estanco (los que cierran a las 14:00 van primero).
@@ -278,3 +278,7 @@ NOVEDADES DE LA VERSIÓN 3.16
 - Zonas rehechas: de 30 a 27. Cada estanco que dijo que no tiene un sustituto cercano en su zona.
 - Los que no compraron vuelven a salir en la ruta. Para no ir a uno, deslízalo a la izquierda; para
   quitarlos todos, desmarca «No compraron» al empezar la ruta.
+
+NOVEDADES DE LA VERSIÓN 3.17
+- Hoy y el Mapa numeran desde el principio todos los estancos que tendrá la ruta, no solo los que faltan
+  por visitar. La hora a la que se terminaría también cuenta con todos.
