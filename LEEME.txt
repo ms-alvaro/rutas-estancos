@@ -1,4 +1,4 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 3.8)
+RUTAS DE ESTANCOS – Instrucciones (versión 3.9)
 
 QUÉ ES
 Una app para el móvil con los estancos de Madrid repartidos en 20 zonas: una zona por día de trabajo, de lunes a viernes.
@@ -162,3 +162,27 @@ NOVEDADES DE LA VERSIÓN 3.8
 - Los dos estancos mudados (nº 280219 y nº 280804) aparecen como sin visitar: ya no se muestra
   "La última vez… Cerrado", porque esa visita fue en el local antiguo. Lo anotado no se borra:
   sigue en el historial de la ficha (Más), marcado como "en el local antiguo".
+
+NOVEDADES DE LA VERSIÓN 3.9
+- Arreglado el orden de la ruta: los estancos ya visitados que se metían en la ruta (dudas,
+  compraron, volver por el jefe…) se colocaban al final, después de los no visitados, y
+  obligaban a dar vueltas. Ahora van intercalados, cada uno en su sitio del recorrido.
+- "¿A quién visitas?": al empezar ruta ya vienen marcados también "Dudas" y "Compraron".
+  Solo quedan sin marcar "No compraron" y "Traspasos" (se añaden tocándolos).
+- En la ruta de hoy, el estanco que se acaba de visitar ya no salta de sitio: se queda donde
+  estaba, atenuado, con su número y la hora ("Visitado · 10:35"). Los demás no se renumeran.
+- El mapa de la zona con ruta de hoy enseña esa misma ruta, con los mismos números que la
+  lista, y se pone al día solo cuando cambia el orden o se anota una visita.
+- Mapa → "Todas las zonas": botón nuevo "Zonas" que colorea cada estanco según su zona y
+  pone el número de cada zona encima. Tocar un número abre la lista de esa zona.
+- Rutas por carretera: con cobertura, la línea del mapa sigue las calles (en coche o andando,
+  según "¿Cómo vas?") y las horas de llegada de la ruta de hoy se calculan con el recorrido
+  real por calles, no en línea recta. No tiene en cuenta el tráfico: para eso, el botón "Ir"
+  abre Google Maps. En metro y sin cobertura se sigue calculando como antes.
+  Para esto la app consulta un servicio gratuito de mapas (routing.openstreetmap.de) y le
+  envía solo las coordenadas de los estancos de la ruta, nunca la posición del móvil.
+- El orden de recorrido de las 20 zonas se ha recalculado con el recorrido real por calles
+  (antes era en línea recta): en conjunto, un 20 % menos de kilómetros.
+- La ruta de hoy también se ordena con los tiempos por calles cuando están descargados.
+- Con cobertura, la app deja descargados los tiempos y el recorrido por calles de la zona de
+  hoy y de las dos siguientes, para que se vean aunque luego falte la cobertura.
