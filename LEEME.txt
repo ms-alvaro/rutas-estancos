@@ -1,4 +1,4 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 3.26)
+RUTAS DE ESTANCOS – Instrucciones (versión 3.27)
 
 QUÉ ES
 Una app para el móvil con los estancos de Madrid repartidos en 27 zonas: una zona por día de trabajo, de lunes a viernes.
@@ -337,3 +337,23 @@ NOVEDADES DE LA VERSIÓN 3.25
 
 NOVEDADES DE LA VERSIÓN 3.26
 - Los estancos de un grupo que lleva la sede (por ejemplo, los del grupo cuyo jefe está en Gran Vía) ya no cuentan en el total de arriba ni en el de cada zona mientras no se visiten. Si alguno se visita, sí cuenta.
+
+NOVEDADES DE LA VERSIÓN 3.27
+- Si una nota dice cuándo volver, la app lo apunta sola y lo dice al guardar («te lo recuerdo el mié 23 dic»).
+  Entiende «el día 23», «el 23/12», «el 23 del 12», «el 30 de diciembre», «vuelvo el lunes», «la semana que viene»,
+  y también lo general: «en enero», «a mediados de enero», «después de reyes» → el día que toca su zona ese mes
+  (si su zona no cae ese mes, un día de trabajo de ese mes).
+- Al empezar o seguir la ruta sale «Avisos de hoy»: «Hoy toca volver a…» con la nota, y tres botones:
+  «Al principio» o «Al final» (de la ruta de hoy) u «Otro día» (pasa al siguiente día de trabajo).
+  Lo que no se visite vuelve a salir cada día hasta que se visite (si ese día no trabajas, sale al siguiente).
+- En el mismo aviso: «Acuérdate hoy» con lo que hay que llevar a los de la ruta (regalos, catálogo…).
+  Y al pulsar «Ir» en ese estanco, antes de abrir el mapa: «Acuérdate: en … hay que llevarle …».
+- Si una nota dice «solo martes y jueves» (o «solo los lunes»…), ese estanco queda con esos días
+  y su zona se planifica solo esos días. Se ve y se cambia en el estanco, en «¿Cuándo está el jefe?» › «Solo esos días».
+- Las notas del último mes que ya decían cuándo volver o «solo …» también quedan apuntadas.
+- Se cambia o se quita en «Más» › «Próxima visita».
+- Quitar de rutas futuras: en el estanco › «Más» › «Quitar de rutas futuras». Lo primero es «No volver de momento» (sin dar motivo:
+  otro distribuidor, no hay feeling…); también «No quiere que vuelva» y «Ya no existe». Ya no sale en ninguna ruta,
+  pero sigue contando en el total (no sube lo visitado). Si no estás en el estanco, avisa y queda anotado.
+  Se ven todos en Hoy › «Quitados de tus rutas»; para volver a ponerlo: ábrelo › «Más» › «Volver a ponerlo en mis rutas».
+- En «Resumen de hoy», las notas salen con su fecha, igual que en el estanco.
