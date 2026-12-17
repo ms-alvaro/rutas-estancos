@@ -1,4 +1,4 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 3.19)
+RUTAS DE ESTANCOS – Instrucciones (versión 3.20)
 
 QUÉ ES
 Una app para el móvil con los estancos de Madrid repartidos en 27 zonas: una zona por día de trabajo, de lunes a viernes.
@@ -294,3 +294,9 @@ NOVEDADES DE LA VERSIÓN 3.19
   (y se descargan con cobertura).
 - Corregida la posición de 5 estancos de la zona 2 (Cándido Mateos 23, Melchor Fernández Almagro 46,
   Monforte de Lemos S/N en La Vaguada, Ginzo de Limia 31 y La Bañeza 40): estaban a 80-145 m.
+
+NOVEDADES DE LA VERSIÓN 3.20
+- Leyenda del mapa más corta: «Hoy: número, orden de visita · atenuado, ya visitado».
+- En el mapa de una zona, al cerrar la ficha de un estanco se vuelve a ver toda la zona.
+- En el Mapa, la lista de una zona se arrastra por el asa de arriba: hacia abajo queda solo la barra de la
+  zona y el mapa casi entero; hacia arriba, más lista. Tocar la barra la abre o la pliega.
