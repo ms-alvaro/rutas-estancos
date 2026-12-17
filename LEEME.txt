@@ -1,4 +1,4 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 3.23)
+RUTAS DE ESTANCOS – Instrucciones (versión 3.24)
 
 QUÉ ES
 Una app para el móvil con los estancos de Madrid repartidos en 27 zonas: una zona por día de trabajo, de lunes a viernes.
@@ -318,3 +318,12 @@ NOVEDADES DE LA VERSIÓN 3.23
   Para cambiar una nota (también la de hoy): tocarla en la lista, o «Corregir notas»; se abre todo el
   texto con esa nota marcada.
 - En coche, el margen para marcar una visita es de 400 m (andando o en metro, 200 m).
+
+NOVEDADES DE LA VERSIÓN 3.24
+- Notas: tocar fuera del campo (en cualquier sitio de la pantalla, también arriba) es como pulsar ✓.
+- Todas las notas llevan la fecha igual, por ejemplo «16 nov 2026». Las antiguas («16/11 (notas de ruta)»,
+  «27/11:», «17 dic 26») se ven ya con ese formato.
+- Al tocar la franja negra «EN RUTA» de arriba se abre una tarjeta con la siguiente parada y la hora de
+  llegada, el avance del día (verde, hechos; blanco, el siguiente) y la hora a la que terminarías.
+  Botones: «Ver la ruta», «Cómo llegar» (abre Google Maps) y «Terminar». Se cierra tocando fuera o
+  deslizándola hacia arriba. «Terminar» de la franja sigue igual.
