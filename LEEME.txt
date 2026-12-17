@@ -1,4 +1,4 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 3.20)
+RUTAS DE ESTANCOS – Instrucciones (versión 3.23)
 
 QUÉ ES
 Una app para el móvil con los estancos de Madrid repartidos en 27 zonas: una zona por día de trabajo, de lunes a viernes.
@@ -300,3 +300,21 @@ NOVEDADES DE LA VERSIÓN 3.20
 - En el mapa de una zona, al cerrar la ficha de un estanco se vuelve a ver toda la zona.
 - En el Mapa, la lista de una zona se arrastra por el asa de arriba: hacia abajo queda solo la barra de la
   zona y el mapa casi entero; hacia arriba, más lista. Tocar la barra la abre o la pliega.
+
+NOVEDADES DE LA VERSIÓN 3.21
+- Al escribir una nota (o un contacto), el campo se coloca encima del teclado y no queda tapado.
+
+NOVEDADES DE LA VERSIÓN 3.22
+- Para marcar una visita de hoy (Compró, No compró, Duda, Traspaso, Cerrado) hay que estar en el estanco:
+  el GPS tiene que dar menos de 200 m, o 400 m si la ruta es en coche (más el margen de error del GPS). Si está lejos, la app no lo
+  marca y pregunta por qué no lo visitas: «Hoy está cerrado», «Lo visito otro día», «No le interesa, no
+  vuelvo» u «Otro motivo…» (se escribe). La respuesta queda en la nota del estanco (con la fecha) y, en ruta, sale de la ruta de hoy; sigue
+  pendiente para la próxima vuelta.
+- Quitar una marca, o anotar visitas de otro día, no lo pide. Si el móvil no da la ubicación, deja marcar.
+
+NOVEDADES DE LA VERSIÓN 3.23
+- Notas más cómodas: al pulsar Nota se ven las notas de antes (la última abajo) y debajo un campo vacío para
+  la nueva. Se escribe y ya está: se guarda sola, en su propia línea y con la fecha de hoy.
+  Para cambiar una nota (también la de hoy): tocarla en la lista, o «Corregir notas»; se abre todo el
+  texto con esa nota marcada.
+- En coche, el margen para marcar una visita es de 400 m (andando o en metro, 200 m).
