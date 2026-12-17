@@ -1,4 +1,4 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 3.28)
+RUTAS DE ESTANCOS – Instrucciones (versión 3.29)
 
 QUÉ ES
 Una app para el móvil con los estancos de Madrid repartidos en 27 zonas: una zona por día de trabajo, de lunes a viernes.
@@ -363,3 +363,12 @@ NOVEDADES DE LA VERSIÓN 3.28
   (con el motivo; queda anotado que no estabas allí).
 - En ruta, al volver a abrir la app se abre sola unos segundos la tarjeta de la ruta con el siguiente estanco.
   Tocándola en cualquier sitio vas directo a la ruta. Si no la tocas, se recoge sola.
+
+NOVEDADES DE LA VERSIÓN 3.29
+- Citas a una hora: si la nota dice la hora («volver el 23 a las 10», «a las 5 de la tarde», «10:30»…), queda apuntada con la fecha. También se puede poner a mano en «Más» › «Próxima visita» (fecha y hora).
+- Ese día el plan pone la zona que te queda más cerca de ese estanco (si puede, la suya), para llegar sin desviarte. Lo ya planeado hasta el día en que la apuntas no cambia.
+- Al guardarla avisa: «te lo recuerdo el 23 a las 10:00 · ese día vas a la Zona 20, cerca». Si ese día no trabajas, también te lo dice, para que lo cambies con el cliente.
+- Ese día, en «Avisos de hoy», sale primero «A las 10:00»: el estanco entra en la ruta en el punto en que llegas a esa hora, aunque sea de otra zona. En la ruta lleva «Cita hoy a las 10:00».
+- Cuando toca salir hacia la cita, la franja de arriba lo dice («Sal a las 9:52 · cita 10:00 en…», luego «Sal ya · cita 10:00 en…») y el móvil vibra una vez.
+- Notas: la fecha sale arriba, en la primera línea, también en notas antiguas sin fecha en cada línea.
+- La ficha de un estanco que no está en la ruta ya no lleva el cuadradito con un punto.
