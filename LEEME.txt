@@ -1,4 +1,4 @@
-RUTAS DE ESTANCOS – Instrucciones (versión 3.25)
+RUTAS DE ESTANCOS – Instrucciones (versión 3.26)
 
 QUÉ ES
 Una app para el móvil con los estancos de Madrid repartidos en 27 zonas: una zona por día de trabajo, de lunes a viernes.
@@ -334,3 +334,6 @@ NOVEDADES DE LA VERSIÓN 3.25
 - Los ya visitados de la ruta salen siempre atenuados, también si antes abriste su "Más".
 - Al deslizar la lista de una zona en el mapa, el mapa ya no deja un hueco en blanco.
 - Fuera el botón «Corregir notas»: para corregir, se toca la nota.
+
+NOVEDADES DE LA VERSIÓN 3.26
+- Los estancos de un grupo que lleva la sede (por ejemplo, los del grupo cuyo jefe está en Gran Vía) ya no cuentan en el total de arriba ni en el de cada zona mientras no se visiten. Si alguno se visita, sí cuenta.
