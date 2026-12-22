@@ -1,7 +1,7 @@
 /* Rutas de Estancos – funcionamiento sin conexión.
    La app se abre siempre desde la copia guardada en el móvil (al instante, con o sin cobertura)
    y, si hay internet, se actualiza en segundo plano para la próxima vez. */
-const C = 'estancos-app-v95';
+const C = 'estancos-app-v96';
 // El mapa descargado se guarda aparte ('estancos-mapa-v1') y lo gestiona la propia app: no se toca aquí.
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon.png'];
 
